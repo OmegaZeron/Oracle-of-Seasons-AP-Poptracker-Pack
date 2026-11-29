@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"package_version": "10.2.1",
+			"download_url": "https://github.com/OmegaZeron/Oracle-of-Seasons-AP-Poptracker-Pack/releases/download/10.2.1/seasons_ap.zip",
+			"sha256": "41fdb6b9014eaf477cbcc5b9860c223d0fb40f3e73909636f6110b727fb6ca94",
+			"changelog": ["Small/Master Key fix"]
+		},
+		{
 			"package_version": "10.2.0",
 			"download_url": "https://github.com/OmegaZeron/Oracle-of-Seasons-AP-Poptracker-Pack/releases/download/10.2.0/seasons_ap.zip",
 			"sha256": "2a18da1c122d015aa4128a106ab21ed0f5f925972b565829697111c42eb6901d",

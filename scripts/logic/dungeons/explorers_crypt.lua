@@ -128,10 +128,6 @@ CryptDarknutBridge:connect_one_way_entrance(CryptPastDarknutBridge, function()
 				Shield,
 				MediumLogic
 			)
-		),
-		All(
-			MagnetGlove,
-			MediumLogic
 		)
 	)
 end)
@@ -150,8 +146,12 @@ CryptPastDarknutBridge:connect_one_way_entrance(CryptDarknutBridgeTrampolines, f
 		)
 	)
 end)
-CryptDarknutBridgeTrampolines:connect_one_way_entrance(CryptFastPlatform, CanKillStalfos)
-CryptFastPlatform:connect_one_way(CryptFastPlatformChest, function() return Has(Feather) end)
+CryptDarknutBridgeTrampolines:connect_one_way(CryptFastPlatform, function()
+	return All(
+		Feather,
+		CanKillStalfos
+	)
+end)
 -- 4 keys
 CryptDarknutBridge:connect_one_way_entrance(PoeSisters, function()
 	return All(
